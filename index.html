@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Project Leverage: More coaching. Less chasing.</title>
-<meta name="description" content="The WhatsApp front desk for academies, gyms and coaches. It answers enquiries, follows up and sends renewal reminders, in your voice.">
+<meta name="description" content="Systems that run behind academies, gyms and coaches. They answer enquiries on WhatsApp, follow up and send renewal reminders, in your voice.">
 <link rel="canonical" href="https://projectleverage.co/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://projectleverage.co/">
 <meta property="og:site_name" content="Project Leverage">
 <meta property="og:locale" content="en_SG">
 <meta property="og:title" content="More coaching. Less chasing.">
-<meta property="og:description" content="The WhatsApp front desk for academies, gyms and coaches. It answers enquiries, follows up and sends renewal reminders, in your voice.">
+<meta property="og:description" content="Systems that run behind academies, gyms and coaches. They answer enquiries on WhatsApp, follow up and send renewal reminders, in your voice.">
 <meta property="og:image" content="https://projectleverage.co/assets/share.png?v=l4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -129,7 +129,12 @@
   .prob { padding: 72px 0 84px; } .prob .d span { display: block; } .prob .d .late { color: var(--late); }
   .fact { background: var(--red); color: var(--on-red); } .fact .wrap { padding-top: 64px; padding-bottom: 64px; } .fact .big { font-size: clamp(82px, 21vw, 260px); line-height: .82; letter-spacing: -.01em; text-transform: none; } .fact .txt { font: 700 clamp(22px, 3vw, 36px)/1.25 var(--sans); letter-spacing: -.015em; margin-top: 26px; max-width: 18em; } .fact small { display: block; margin-top: 18px; font-size: 15px; max-width: 34em; }
 
-  /* The five parts */
+  /* The lever: a hi goes in, a booking comes out */
+  .mech { padding: 76px 0 70px; overflow: hidden; } .mech .wrap { display: grid; gap: 30px; } .mech h2 span { display: block; } .mech h2 .y { color: var(--red); } .mech p { margin-top: 22px; font-size: 19px; line-height: 1.5; max-width: 25em; }
+  .lever { width: 100%; height: auto; max-width: 720px; margin: 0 auto; } .lever .tri { fill: var(--red); stroke: var(--red); stroke-width: 22; stroke-linejoin: round; } .lever .lamps circle { fill: #fff; } .lever text { font-family: var(--sans); fill: #0B0B0B; } .lever .big { font-weight: 700; font-size: 44px; letter-spacing: -.02em; } .lever .sm { font-weight: 500; font-size: 27px; } .lever .name { font-family: var(--slab); font-weight: 900; font-size: 42px; fill: #fff; }
+  .beam { transform-origin: 400px 223px; transform: rotate(-7deg); }
+
+  /* The five systems */
   .parts { padding: 84px 0 76px; } .parts .intro { margin-bottom: 40px; }
   .part { border-radius: 28px; padding: 32px 22px 26px; display: grid; gap: 30px; margin-bottom: 20px; overflow: hidden; background: var(--card); border: 1px solid var(--line); }
   .part h3 { font-size: clamp(35px, 5vw, 70px); margin: 0; color: var(--head); } .part .say { font: 600 21px/1.35 var(--sans); margin-top: 16px; letter-spacing: -.01em; } .part .more { margin-top: 10px; font-size: 17px; }
@@ -160,6 +165,7 @@
     .phone { left: auto; right: 24px; margin: 0; top: 40px; width: 326px; height: 690px; } .bar { padding-top: 30px; } .chat { font-size: 16px; padding: 18px 14px; gap: 9px; }
     .today { right: auto; left: -62px; bottom: 40px; width: 296px; padding: 18px 20px; }
     .who p { font-size: 18px; } .prob { padding: 130px 0 140px; } .fact .wrap { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 70px; align-items: center; padding-top: 90px; padding-bottom: 90px; } .fact .big { font-size: 19vw; } .fact .txt { margin-top: 0; }
+    .mech { padding: 130px 0; } .mech .wrap { grid-template-columns: minmax(0,1fr) minmax(0,1.05fr); gap: 60px; align-items: center; } .mech h2.d { font-size: clamp(44px, 5vw, 72px); } .mech p { font-size: 22px; }
     .parts { padding: 130px 0 110px; } .parts .intro { margin-bottom: 60px; }
     .part { grid-template-columns: minmax(0,1fr) minmax(0,1.02fr); gap: 60px; padding: 64px; min-height: 540px; align-items: center; border-radius: 36px; margin-bottom: 28px; } .part .say { font-size: 27px; } .part .more { font-size: 19px; } .pic .panel { padding: 22px 26px; } .m { font-size: 18px; }
     .part.flip .words { order: 2; }
@@ -173,6 +179,12 @@
     @keyframes press { 0%, 72%, 100% { transform: none; box-shadow: 0 12px 0 #8F001B, 0 40px 60px -20px rgba(0,0,0,.6); } 80%, 88% { transform: translateY(9px); box-shadow: 0 3px 0 #8F001B, 0 18px 30px -14px rgba(0,0,0,.6); } }
     .chat .b:nth-child(n+3) { animation: pop .45s cubic-bezier(.2,.8,.3,1.2) both; } .chat .b:nth-child(3) { animation-delay: .5s; } .chat .b:nth-child(4) { animation-delay: 1.2s; } .chat .b:nth-child(5) { animation-delay: 2s; } .chat .b:nth-child(6) { animation-delay: 2.7s; }
     .today { animation: rise .9s cubic-bezier(.2,.8,.2,1) both; } .bigsend { animation: press 3.6s ease-in-out infinite; }
+    @keyframes tip { 0%, 22% { transform: rotate(6deg); } 48% { transform: rotate(-8.5deg); } 54%, 95% { transform: rotate(-7deg); } 100% { transform: rotate(6deg); } }
+    @keyframes land { 0%, 8% { opacity: 0; transform: translateY(-70px); } 18%, 93% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    @keyframes booked { 0%, 44% { opacity: 0; transform: scale(.8); } 52%, 93% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    @keyframes lamp { 0%, 20% { opacity: .3; } 24%, 95% { opacity: 1; } 100% { opacity: .3; } }
+    .beam { animation: tip 8s ease-in-out infinite; } .beam .in { animation: land 8s ease-in infinite; } .beam .out { transform-origin: 578px 202px; animation: booked 8s ease-out infinite; }
+    .lamps circle { animation: lamp 8s linear infinite both; } .lamps circle:nth-child(2) { animation-delay: .4s; } .lamps circle:nth-child(3) { animation-delay: .8s; } .lamps circle:nth-child(4) { animation-delay: 1.2s; } .lamps circle:nth-child(5) { animation-delay: 1.6s; }
     @supports (animation-timeline: view()) { .pic > * { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 90%; } }
   }
 </style>
@@ -183,7 +195,7 @@
   <div class="wrap">
     <a class="wm" href="./"><img src="assets/logo.svg?v=l4" width="213" height="38" alt="Project Leverage"></a>
     <nav aria-label="Main">
-      <a href="#parts">What you get</a>
+      <a href="#parts">The systems</a>
       <a href="#send">How it works</a>
       <a href="#faq">Questions</a>
       <a class="btn red small" href="mailto:thien@blueflameautomations.com?subject=Show%20me%20with%20my%20prices&amp;body=Hi%20Thien%2C%20I%20run%20%0A%0AOur%20website%20or%20price%20list%3A%20">See it</a>
@@ -196,7 +208,7 @@
     <div class="wrap">
       <div>
         <h1 class="d"><span>More</span><span>coaching.</span><span class="y">Less</span><span class="y">chasing.</span></h1>
-        <p class="lead">The WhatsApp front desk for academies, gyms and coaches. Turn more of your enquiries into clients, and get your evenings back.</p>
+        <p class="lead">Systems that run behind academies, gyms and coaches. They answer your clients on WhatsApp and follow up, so you get your evenings back.</p>
         <a class="btn red" href="mailto:thien@blueflameautomations.com?subject=Show%20me%20with%20my%20prices&amp;body=Hi%20Thien%2C%20I%20run%20%0A%0AOur%20website%20or%20price%20list%3A%20">See it with your own prices</a>
         <p class="step">10 minutes. Nothing to install.</p>
       </div>
@@ -237,13 +249,30 @@
     </div>
   </section>
 
+  <section class="mech black" aria-labelledby="mech-title">
+    <div class="wrap">
+      <div><h2 class="d" id="mech-title"><span>&ldquo;Hi&rdquo; goes in.</span><span class="y">&ldquo;Booked&rdquo; comes out.</span></h2>
+        <p>In between, your systems answer, follow up and remind. You were asleep.</p></div>
+      <svg class="lever" viewBox="0 0 720 500" role="img" aria-label="A client's hi at 11.04pm lands on one end of a lever. The systems turn, and a booking rises on the other end.">
+        <path class="tri" d="M400 246 L574 476 H226 Z"/>
+        <g class="lamps"><circle cx="336" cy="388" r="10"/><circle cx="368" cy="388" r="10"/><circle cx="400" cy="388" r="10"/><circle cx="432" cy="388" r="10"/><circle cx="464" cy="388" r="10"/></g>
+        <text class="name" x="400" y="452" text-anchor="middle">SYSTEMS</text>
+        <g class="beam">
+          <rect x="20" y="212" width="680" height="22" rx="11" fill="#fff"/>
+          <g class="in"><path d="M36 108 a6 6 0 0 1 6-6 H214 a22 22 0 0 1 22 22 V180 a22 22 0 0 1-22 22 H58 a22 22 0 0 1-22-22 Z" fill="#fff"/><text class="big" x="60" y="150">Hi</text><text class="sm" x="60" y="184">11.04pm</text></g>
+          <g class="out"><path d="M466 78 a26 26 0 0 1 26-26 H684 a6 6 0 0 1 6 6 V176 a26 26 0 0 1-26 26 H492 a26 26 0 0 1-26-26 Z" fill="#D9FDD3"/><text class="big" x="490" y="116">Booked</text><text class="sm" x="490" y="154">Tuesday</text><text class="sm" x="490" y="184">7.30pm</text></g>
+        </g>
+      </svg>
+    </div>
+  </section>
+
   <section class="parts" id="parts" aria-labelledby="parts-title">
     <div class="wrap">
-      <h2 class="d intro" id="parts-title">Five jobs, off your plate.</h2>
+      <h2 class="d intro" id="parts-title">Five systems, running while you coach.</h2>
 
       <div>
       <article class="part">
-        <div class="words"><h3 class="d">The Front Desk</h3><p class="say">Every enquiry answered, day or night.</p><p class="more">In your voice, from your prices and times.</p></div>
+        <div class="words"><h3 class="d">The Reply System</h3><p class="say">Every enquiry answered, day or night.</p><p class="more">In your voice, from your prices and times.</p></div>
         <div class="pic" aria-hidden="true"><div class="panel">
           <div class="row"><span class="av a1">DT</span><span><b>Daniel Tan</b><i>Classes for adults?</i></span><span class="chip g">Answered</span></div>
           <div class="row"><span class="av a4">S</span><span><b>Siti</b><i>Class for age 7?</i></span><span class="chip g">Answered</span></div>
@@ -253,7 +282,7 @@
       </article>
 
       <article class="part red flip">
-        <div class="words"><h3 class="d">The Follow-up</h3><p class="say">Nobody forgotten after the trial.</p><p class="more">Day 1, day 3, day 7. Then it stops.</p></div>
+        <div class="words"><h3 class="d">The <span style="white-space:nowrap">Follow-Up</span> System</h3><p class="say">Nobody forgotten after the trial.</p><p class="more">Day 1, day 3, day 7. Then it stops.</p></div>
         <div class="pic" aria-hidden="true">
           <div class="panel m"><b>Day 1</b>Hi Priya! How did Aisha find the trial?</div>
           <div class="panel m d3"><b>Day 3</b>There's a spot on Thursday, if she'd like it.</div>
@@ -262,7 +291,7 @@
       </article>
 
       <article class="part black">
-        <div class="words"><h3 class="d">The Renewal Desk</h3><p class="say">Ask before the package runs out, not after.</p><p class="more">It counts the sessions and sends the reminder.</p></div>
+        <div class="words"><h3 class="d">The Renewal System</h3><p class="say">Ask before the package runs out, not after.</p><p class="more">It counts the sessions and sends the reminder.</p></div>
         <div class="pic" aria-hidden="true">
           <div class="count">2 left</div><div class="pips"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="left"></i><i class="left"></i></div>
           <div class="panel m"><b>Marcus</b>Hi Marcus, 2 sessions left on your package. Shall I keep your Saturday slot for the next one?</div>
@@ -270,7 +299,7 @@
       </article>
 
       <article class="part flip">
-        <div class="words"><h3 class="d">Coach Match</h3><p class="say">Finds the coach who's free. The first yes gets the lesson.</p><p class="more">By place, level and time. No more asking one by one.</p></div>
+        <div class="words"><h3 class="d">The Coach Match System</h3><p class="say">Finds the coach who's free. The first yes gets the lesson.</p><p class="more">By place, level and time. No more asking one by one.</p></div>
         <div class="pic" aria-hidden="true"><div class="panel">
           <div class="label">Adult beginner, Tuesday 7pm</div>
           <div class="row"><span class="av a1">B</span><span><b>Coach Ben</b><i>Away on Tuesday</i></span><span class="chip pl">Not free</span></div>
@@ -280,7 +309,7 @@
       </article>
 
       <article class="part black alt">
-        <div class="words"><h3 class="d">The Comeback</h3><p class="say">Old clients, asked back.</p><p class="more">It finds who left, and messages each one.</p></div>
+        <div class="words"><h3 class="d">The Comeback System</h3><p class="say">Old clients, asked back.</p><p class="more">It finds who left, and writes to each one.</p></div>
         <div class="pic" aria-hidden="true">
           <div class="panel m"><b>Jo, last came in September</b>Hi Jo, it's been a while! There's a Wednesday evening class now. Want to come back for one?<div class="send">Sent</div></div>
         </div>
@@ -324,7 +353,7 @@
   <section class="end" aria-labelledby="end-title">
     <div class="wrap">
       <h2 class="d" id="end-title">Your next enquiry is already typing.</h2>
-      <p>Send us your website or price list. We'll show you your own front desk answering.</p>
+      <p>Send us your website or price list. We'll show you the systems answering with it.</p>
       <a class="btn ink" href="mailto:thien@blueflameautomations.com?subject=Show%20me%20with%20my%20prices&amp;body=Hi%20Thien%2C%20I%20run%20%0A%0AOur%20website%20or%20price%20list%3A%20">See it with your own prices</a>
       <p class="step">10 minutes. Or write to <b>thien@blueflameautomations.com</b></p>
     </div>
