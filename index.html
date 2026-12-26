@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Project Leverage: More coaching. Less chasing.</title>
-<meta name="description" content="The WhatsApp front desk for academies, gyms and coaches. It writes your replies, follow-ups and renewal reminders. You check, then tap Send.">
+<meta name="description" content="The WhatsApp front desk for academies, gyms and coaches. It answers enquiries, follows up and sends renewal reminders, in your voice.">
 <link rel="canonical" href="https://projectleverage.co/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://projectleverage.co/">
 <meta property="og:site_name" content="Project Leverage">
 <meta property="og:locale" content="en_SG">
 <meta property="og:title" content="More coaching. Less chasing.">
-<meta property="og:description" content="The WhatsApp front desk for academies, gyms and coaches. It writes your replies, follow-ups and renewal reminders. You check, then tap Send.">
+<meta property="og:description" content="The WhatsApp front desk for academies, gyms and coaches. It answers enquiries, follows up and sends renewal reminders, in your voice.">
 <meta property="og:image" content="https://projectleverage.co/assets/share.png?v=20261226b">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -59,7 +59,7 @@
      "name": "Does it send messages by itself?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. It writes the message, and it waits until you tap Send."
+      "text": "Yes, once you switch that on. Or it can wait for your OK on every message. You choose."
      }
     },
     {
@@ -67,7 +67,7 @@
      "name": "Can it get things wrong?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. That's why you check each message first. When something isn't saved, it's built to ask you, not to guess."
+      "text": "Yes. So when something isn't saved, it's built to ask you, not to guess. And you can have it wait for your OK before anything goes out."
      }
     },
     {
@@ -142,7 +142,7 @@
   .pips { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px; } .pips i { aspect-ratio: 1; border-radius: 50%; background: #3E7C97; } .pips i.left { background: var(--sun); } .count { font: 900 clamp(64px, 9vw, 120px)/.9 var(--slab); color: var(--sun); letter-spacing: -.04em; }
   .send { justify-self: end; display: inline-flex; padding: 10px 18px; border-radius: 10px; background: var(--solid); color: var(--on-solid); font: 700 14px/1.2 var(--sans); margin-top: 12px; }
 
-  /* You tap Send */
+  /* It writes, it sends */
   .tap { text-align: center; padding: 88px 0; overflow: hidden; } .bigsend { display: inline-flex; align-items: center; gap: 18px; margin: 40px 0 46px; padding: 26px 46px; border-radius: 26px; background: var(--sun); color: #12303D; font: 900 clamp(34px, 6vw, 72px)/1 var(--slab); box-shadow: 0 12px 0 #C9971C, 0 40px 60px -20px rgba(0,0,0,.6); }
   .bigsend svg { width: .8em; height: .8em; }
   .three { display: grid; gap: 26px; text-align: left; max-width: 1040px; margin: 0 auto; } .three h3 { font: 700 21px/1.3 var(--sans); color: #fff; margin: 0 0 4px; } .three p { font-size: 17px; }
@@ -173,7 +173,7 @@
     @keyframes pop { from { opacity: 0; transform: translateY(14px) scale(.96); } }
     @keyframes rise { from { transform: translateY(46px); } }
     @keyframes press { 0%, 72%, 100% { transform: none; box-shadow: 0 12px 0 #C9971C, 0 40px 60px -20px rgba(0,0,0,.6); } 80%, 88% { transform: translateY(9px); box-shadow: 0 3px 0 #C9971C, 0 18px 30px -14px rgba(0,0,0,.6); } }
-    .chat .b { animation: pop .45s cubic-bezier(.2,.8,.3,1.2) both; } .chat .b:nth-child(1) { animation-delay: .4s; } .chat .b:nth-child(2) { animation-delay: .9s; } .chat .b:nth-child(3) { animation-delay: 1.3s; } .chat .b:nth-child(4) { animation-delay: 2.3s; } .chat .b:nth-child(5) { animation-delay: 3.3s; } .chat .b:nth-child(6) { animation-delay: 4.1s; }
+    .chat .b:nth-child(n+3) { animation: pop .45s cubic-bezier(.2,.8,.3,1.2) both; } .chat .b:nth-child(3) { animation-delay: .5s; } .chat .b:nth-child(4) { animation-delay: 1.2s; } .chat .b:nth-child(5) { animation-delay: 2s; } .chat .b:nth-child(6) { animation-delay: 2.7s; }
     .today { animation: rise .9s cubic-bezier(.2,.8,.2,1) both; } .bigsend { animation: press 3.6s ease-in-out infinite; }
     @supports (animation-timeline: view()) { .pic > * { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 90%; } }
   }
@@ -202,7 +202,7 @@
         <a class="btn sun" href="mailto:thien@blueflameautomations.com?subject=Show%20me%20with%20my%20prices&amp;body=Hi%20Thien%2C%20I%20run%20%0A%0AOur%20website%20or%20price%20list%3A%20">See it with your own prices</a>
         <p class="step">10 minutes. Nothing to install.</p>
       </div>
-      <div class="stage" role="img" aria-label="A WhatsApp chat goes from a question about adult beginner classes to a booked trial, next to a list of people with replies ready to send">
+      <div class="stage" role="img" aria-label="A WhatsApp chat goes from a question about adult beginner classes to a booked trial, next to a list of messages already sent today">
         <div class="phone" aria-hidden="true"><div class="screen">
           <div class="bar"><span class="av a1">DT</span>Daniel Tan</div>
           <div class="chat">
@@ -215,10 +215,10 @@
           </div>
         </div></div>
         <div class="panel today" aria-hidden="true">
-          <h3>Waiting for you</h3>
-          <div class="row"><span class="av a2">P</span><span><b>Priya</b><i>Aisha loved the trial!</i></span><span class="chip g">Ready</span></div>
-          <div class="row"><span class="av a3">M</span><span><b>Marcus</b><i>2 sessions left</i></span><span class="chip g">Ready</span></div>
-          <div class="row"><span class="av a4">G</span><span><b>Grace</b><i>Can I try one first?</i></span><span class="chip g">Ready</span></div>
+          <h3>Done for you today</h3>
+          <div class="row"><span class="av a2">P</span><span><b>Priya</b><i>Trial follow-up</i></span><span class="chip g">Sent</span></div>
+          <div class="row"><span class="av a3">M</span><span><b>Marcus</b><i>Renewal reminder</i></span><span class="chip g">Sent</span></div>
+          <div class="row"><span class="av a4">G</span><span><b>Grace</b><i>Trial booked</i></span><span class="chip g">Sent</span></div>
         </div>
       </div>
     </div>
@@ -244,12 +244,12 @@
       <h2 class="d intro" id="parts-title">Five jobs, off your plate.</h2>
 
       <article class="part">
-        <div class="words"><h3 class="d">The Front Desk</h3><p class="say">Every enquiry on one list, with the reply already written.</p><p class="more">In your voice, from your prices and times.</p></div>
+        <div class="words"><h3 class="d">The Front Desk</h3><p class="say">Every enquiry answered, day or night.</p><p class="more">In your voice, from your prices and times.</p></div>
         <div class="pic" aria-hidden="true"><div class="panel">
-          <div class="row"><span class="av a1">DT</span><span><b>Daniel Tan</b><i>Classes for adults?</i></span><span class="chip g">Reply ready</span></div>
-          <div class="row"><span class="av a4">S</span><span><b>Siti</b><i>Class for age 7?</i></span><span class="chip g">Reply ready</span></div>
+          <div class="row"><span class="av a1">DT</span><span><b>Daniel Tan</b><i>Classes for adults?</i></span><span class="chip g">Answered</span></div>
+          <div class="row"><span class="av a4">S</span><span><b>Siti</b><i>Class for age 7?</i></span><span class="chip g">Answered</span></div>
           <div class="row"><span class="av a2">K</span><span><b>Kelly Wong</b><i>I hurt my knee</i></span><span class="chip am">Needs you</span></div>
-          <div class="row"><span class="av a3">R</span><span><b>Ryan</b><i>Saturday 10am?</i></span><span class="chip g">Reply ready</span></div>
+          <div class="row"><span class="av a3">R</span><span><b>Ryan</b><i>Saturday 10am?</i></span><span class="chip g">Answered</span></div>
         </div></div>
       </article>
 
@@ -263,7 +263,7 @@
       </article>
 
       <article class="part blue">
-        <div class="words"><h3 class="d">The Renewal Desk</h3><p class="say">Ask before the package runs out, not after.</p><p class="more">It counts the sessions and writes the reminder.</p></div>
+        <div class="words"><h3 class="d">The Renewal Desk</h3><p class="say">Ask before the package runs out, not after.</p><p class="more">It counts the sessions and sends the reminder.</p></div>
         <div class="pic" aria-hidden="true">
           <div class="count">2 left</div><div class="pips"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="left"></i><i class="left"></i></div>
           <div class="panel m"><b>Marcus</b>Hi Marcus, 2 sessions left on your package. Shall I keep your Saturday slot for the next one?</div>
@@ -281,9 +281,9 @@
       </article>
 
       <article class="part deep">
-        <div class="words"><h3 class="d">The Comeback</h3><p class="say">Old clients, asked back.</p><p class="more">It finds who left, and writes each one a message.</p></div>
+        <div class="words"><h3 class="d">The Comeback</h3><p class="say">Old clients, asked back.</p><p class="more">It finds who left, and messages each one.</p></div>
         <div class="pic" aria-hidden="true">
-          <div class="panel m"><b>Jo, last came in September</b>Hi Jo, it's been a while! There's a Wednesday evening class now. Want to come back for one?<div class="send">Tap to send</div></div>
+          <div class="panel m"><b>Jo, last came in September</b>Hi Jo, it's been a while! There's a Wednesday evening class now. Want to come back for one?<div class="send">Sent</div></div>
         </div>
       </article>
       <p style="text-align:center;margin-top:56px"><a class="btn sun" href="mailto:thien@blueflameautomations.com?subject=Show%20me%20with%20my%20prices&amp;body=Hi%20Thien%2C%20I%20run%20%0A%0AOur%20website%20or%20price%20list%3A%20">See it with your own prices</a></p>
@@ -292,12 +292,12 @@
 
   <section class="tap sea" id="send" aria-labelledby="send-title">
     <div class="wrap">
-      <h2 class="d" id="send-title">It writes. You tap</h2>
-      <div class="bigsend" aria-hidden="true">Send <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 3l20 9-20 9 4-9zM6 12h9" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+      <h2 class="d" id="send-title">It writes. It sends.</h2>
+      <div class="bigsend" aria-hidden="true">Sent <svg viewBox="0 0 30 20" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" style="width:1.1em"><path d="M2 11l6 6L20 3M13 15l2 2L28 3"/></svg></div>
       <div class="three">
         <div><h3>1. Link your WhatsApp</h3><p>Same number. Your clients and coaches change nothing.</p></div>
         <div><h3>2. Save how you run things</h3><p>Prices, times, rules, and how you write. We do it with you.</p></div>
-        <div><h3>3. Check, tap, done</h3><p>If someone's hurt or upset, it's built to stay quiet and tell you.</p></div>
+        <div><h3>3. Let it run</h3><p>It sends by itself, or waits for your OK. If someone's hurt or upset, it's built to stay quiet and tell you.</p></div>
       </div>
     </div>
   </section>
@@ -313,8 +313,8 @@
     <div class="wrap"><h2 class="d" id="faq-title" style="font-size:clamp(34px,4.4vw,60px)">Straight answers</h2>
       <div>
         <details><summary>Is anyone using it yet?</summary><p>Not with real clients yet. We're setting up our first few businesses by hand, so you get us directly.</p></details>
-        <details><summary>Does it send messages by itself?</summary><p>No. It writes the message, and it waits until you tap Send.</p></details>
-        <details><summary>Can it get things wrong?</summary><p>Yes. That's why you check each message first. When something isn't saved, it's built to ask you, not to guess.</p></details>
+        <details><summary>Does it send messages by itself?</summary><p>Yes, once you switch that on. Or it can wait for your OK on every message. You choose.</p></details>
+        <details><summary>Can it get things wrong?</summary><p>Yes. So when something isn't saved, it's built to ask you, not to guess. And you can have it wait for your OK before anything goes out.</p></details>
         <details><summary>Do my clients or coaches need an app?</summary><p>No. They keep using WhatsApp, on the number they already have for you.</p></details>
         <details><summary>Is my data safe?</summary><p>We never sell your chats or use them to train AI. Before we connect your number, we agree in writing what we read and how long we keep it. More in the <a href="privacy/">Privacy Policy</a>.</p></details>
       </div>
